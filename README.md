@@ -47,10 +47,11 @@ Because this is a medical screening problem, model evaluation prioritizes **Reca
 
 ```text
 IB_FinalPresentation/
-├── data.csv              # WDBC dataset
-├── main.ipynb            # Complete analysis, modeling, evaluation & interpretability notebook
-├── requirements.txt      # Python dependencies
-└── README.md             # Project documentation
+├── data.csv                           # WDBC dataset
+├── main.ipynb                         # Complete analysis, modeling, evaluation & interpretability notebook
+├── exploracion_datos.ipynb            # Data cleanup and exploration
+├── requirements.txt                   # Python dependencies
+└── README.md                          # Project documentation
 ```
 
 ---
@@ -141,7 +142,7 @@ Both standardized `Logistic Regression` coefficients and test-set `Permutation I
 
 1. **Clone the repository** (or download the project files):
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/RaquelSuarezSanchez/IB_FinalPresentation 
    cd IB_FinalPresentation
    ```
 
